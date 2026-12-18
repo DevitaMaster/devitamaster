@@ -64,7 +64,7 @@ Mais do que demonstrar funcionalidades, o projeto busca evidenciar a engenharia 
 
 **Conheça o projeto:**
 
-- [Portfólio técnico MERAXES](https://github.com/DevitaMaster/portfolio-meraxes-plataforma-de-gestao-automotiva)
+- [Portfólio técnico MERAXES](https://devitamaster.github.io/meraxes/)
 
 ## Tecnologias e ferramentas
 
